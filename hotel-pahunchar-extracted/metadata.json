@@ -1,0 +1,7 @@
+{
+  "name": "Hotel Pahunchar Luxury Stay",
+  "description": "A premium, modern hotel website for Hotel Pahunchar featuring elegant dark design, luxury room showcases, and seamless booking integration.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
